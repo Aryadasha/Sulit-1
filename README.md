@@ -1,0 +1,1 @@
+penggunaan funsi for disini adalah untuk loop yang menyesuaikan ada berapa jumlah siswa yang nilainya ingin dirata-rata lalu di bagi menggunakan simbol /.<img width="1137" height="236" alt="Screenshot 2025-11-03 124259" src="https://github.com/user-attachments/assets/9f2f1ae5-a184-44e0-827f-76f68c76bc70" />
